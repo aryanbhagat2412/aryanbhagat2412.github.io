@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aryan Bhagat | Azure Data Engineer</title>
+<meta name="description" content="Aryan Bhagat, Azure Data Engineer in Pune. ADF, Databricks, PySpark, Snowflake and Microsoft Fabric.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f1a;--panel:#111827;--line:#1f2a3d;--text:#eef1ff;--muted:#8d95b8;--a1:#22d3ee;--a2:#9fb0d0;--a3:#22d3ee;--head:"Sora",system-ui,sans-serif;--body:"DM Sans",system-ui,sans-serif;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 var(--body);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+a{color:inherit}a:focus-visible,button:focus-visible{outline:2px solid var(--a3);outline-offset:3px}
+.w{max-width:1040px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:60px}
+.brand{font:800 18px var(--head);text-decoration:none}nav{display:flex;gap:20px}nav a{color:var(--muted);text-decoration:none;font-size:15px}nav a:hover{color:var(--text)}
+.hero{position:relative;padding:80px 0 70px;overflow:hidden}
+
+.hero .w{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.hi{color:var(--a1);font:500 16px var(--head);margin:0 0 10px}
+h1{font:800 clamp(46px,8.5vw,92px)/1.12 var(--head);letter-spacing:-.03em;margin:0 0 12px;padding-bottom:.06em;}
+@keyframes sh{to{background-position:250% 0}}
+.type{font:500 clamp(19px,3vw,26px) var(--head);min-height:1.5em;margin:0 0 20px}
+@keyframes bl{50%{opacity:0}}
+.lede{color:var(--muted);max-width:52ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:var(--r);border:1px solid var(--line);background:var(--panel);text-decoration:none;font-weight:500;font-size:15px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--a1);box-shadow:0 8px 28px -8px var(--a1)}
+.btn.p{background:var(--a1);border:0;color:#04101a;font-weight:700}
+.ph{position:relative;aspect-ratio:1;max-width:340px;justify-self:center;width:100%}
+
+
+.im{position:relative;width:100%;height:100%;border-radius:50%;background:var(--panel);display:grid;place-items:center;overflow:hidden;font:800 80px var(--head);color:var(--a1);border:2px solid var(--line)}
+.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:-10px 0 20px}
+.stat{padding:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel)}
+.stat b{display:block;font:800 36px var(--head);color:var(--a1)}.stat span{color:var(--muted);font-size:14px}
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:16px 0;position:relative;z-index:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;gap:36px;width:max-content;animation:mq 34s linear infinite;font:500 18px var(--head);color:var(--muted)}
+.mq span::before{content:"◆ ";color:var(--a1);font-size:11px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:72px 0;position:relative;z-index:1}
+h2{font:800 clamp(28px,4.5vw,40px) var(--head);letter-spacing:-.02em;margin:0 0 30px}
+h2::after{content:"";display:block;width:56px;height:4px;margin-top:12px;border-radius:9px;background:var(--a1)}
+.two{display:grid;grid-template-columns:1.2fr 1fr;gap:44px}
+.story p{margin:0 0 16px;max-width:60ch}.story .draft{font-size:13px;color:var(--a3)}
+.tl{margin:0;padding:0 0 0 22px;list-style:none;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 16px}.tl li::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--a1);box-shadow:0 0 0 5px var(--bg)}
+.tl b{display:block;font-family:var(--head)}.tl span{color:var(--muted);font-size:14px}
+.card{padding:26px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);transition:border-color .25s,transform .25s}
+.card:hover{border-color:var(--a1)}
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.sk h3{font:700 17px var(--head);margin:0 0 8px;color:var(--a1)}.sk p{margin:0;color:var(--muted);font-size:15px}
+.job h3,.pj h3{font:700 22px var(--head);margin:0}.meta{color:var(--muted);font-size:15px}
+ul.pt{padding-left:20px;margin:14px 0 0;display:grid;gap:9px}ul.pt li::marker{color:var(--a1)}
+.pj{margin-bottom:22px}.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0}
+.tags li{font-size:13px;padding:3px 11px;border-radius:99px;border:1px solid var(--line);color:var(--a2)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 0;margin:22px 0 6px;padding:18px;border-radius:var(--r);background:var(--bg);border:1px dashed var(--line)}
+.nd{padding:7px 13px;border-radius:8px;border:1px solid var(--c,var(--line));font-size:13.5px;background:var(--panel);box-shadow:0 0 14px -6px var(--c,transparent)}
+.ar{width:34px;height:2px;margin:0 3px;background:repeating-linear-gradient(90deg,var(--a1) 0 6px,transparent 6px 12px);background-size:12px 2px;}
+@keyframes dash{to{background-position:12px 0}}
+.br{--c:#d08a4e}.sv{--c:#c5cedc}.gd{--c:#ecc65c}
+.rs{display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;background:linear-gradient(135deg,var(--panel),color-mix(in srgb,var(--a2) 14%,var(--panel)))}
+.rs p{margin:0 0 18px;color:var(--muted)}
+.ct{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px}.ct span{display:inline-block;min-width:88px;color:var(--muted)}
+footer{padding:26px 0 90px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;position:relative;z-index:1}
+
+.cert{display:grid;grid-template-columns:1fr 1fr;gap:16px}.cert h3{font:700 18px var(--head);margin:0 0 4px}.cert p{margin:10px 0 0;color:var(--muted);font-size:15px}
+.arch{margin:22px 0 6px;display:grid;gap:16px}.arch .top{display:grid;grid-template-columns:1.5fr 1fr;gap:14px}
+.pn{padding:14px 16px;border-radius:var(--r);background:var(--bg);border:1px dashed var(--line)}.pn h4{margin:0 0 8px;font:600 13px var(--head);color:var(--a1)}
+.pn .cs{display:flex;flex-wrap:wrap;gap:6px}.pn .cs span{font-size:13px;padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:var(--panel)}.pn p{margin:0;font-size:14px;color:var(--muted)}
+.stg{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 30px}
+.sg{position:relative;padding:16px 14px 13px;border-radius:var(--r);border:1px solid var(--c,var(--line));background:var(--panel);box-shadow:none}
+.sg::after{content:"";position:absolute;top:50%;right:-26px;width:22px;height:2px;background:repeating-linear-gradient(90deg,var(--a1) 0 5px,transparent 5px 10px);background-size:10px 2px;}
+.sg:nth-child(4n)::after,.sg:last-child::after{display:none}
+.sg b{display:block;font:700 14.5px var(--head)}.sg span{display:block;font-size:13px;color:var(--muted);line-height:1.4;margin-top:2px}
+.sg i{position:absolute;top:-10px;left:12px;font:700 11px var(--head);font-style:normal;background:var(--bg);color:var(--c,var(--a1));padding:1px 8px;border-radius:99px;border:1px solid var(--c,var(--line))}
+.mn{padding:12px 16px;border-radius:var(--r);border:1px dashed var(--a3);color:var(--muted);font-size:14px}.mn b{color:var(--a3);font-family:var(--head)}
+@keyframes gp{50%{box-shadow:0 0 18px -6px var(--a3)}}
+@media(max-width:780px){.cert,.arch .top,.stg{grid-template-columns:1fr}.sg::after,.sg:nth-child(4n)::after{display:block;right:auto;left:50%;top:auto;bottom:-20px;width:2px;height:16px;animation:none;background:repeating-linear-gradient(180deg,var(--a1) 0 4px,transparent 4px 8px)}.sg:last-child::after{display:none}}
+@media(max-width:780px){.hero .w,.two,.rs{grid-template-columns:1fr}.ph{max-width:240px;order:-1}.stats{grid-template-columns:1fr 1fr}.sk{grid-template-columns:1fr}nav a:nth-child(n+4){display:none}.hero{padding-top:44px}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+.hero .w{grid-template-columns:1fr}.hero .lede{max-width:60ch}</style>
+</head>
+<body data-theme="1">
+<header><div class="w"><a class="brand" href="#top">Aryan Bhagat</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="hero">
+<div class="w"><div>
+<p class="hi">Hi, I’m</p><h1>Aryan Bhagat</h1><p class="type">Azure Data Engineer with an AI background</p>
+<p class="lede">Azure Data Engineer with 2.5+ years of experience building pipelines on Azure, Databricks and Microsoft Fabric. I also bring working knowledge of AI and a few hands-on projects.</p>
+<div class="btns"><a class="btn p" href="Aryan_Bhagat_Resume.pdf" download="Aryan_Bhagat_Resume.pdf">Download resume</a><a class="btn" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a></div></div>
+</div>
+
+
+
+<section id="about"><div class="w two">
+<div class="story rv"><h2>My story</h2>
+<p>I’m an Azure Data Engineer with 2.5+ years of experience. Since June 2024 at N.V. Data Systems I’ve built pipelines across healthcare and logistics that pull data from databases, REST APIs and files, then clean, validate and shape it into tables people trust for decisions.</p>
+<p>My day-to-day is Azure Data Factory, Databricks, PySpark, Delta Lake and Microsoft Fabric: metadata-driven pipelines, incremental loads, the Medallion architecture, and alerts when something breaks.</p>
+<p>I also studied Artificial Intelligence (B.Tech, 2021 to 2025) and have working knowledge of ML and Gen AI. I’ve built a few projects on the side, like a CNN that detects pneumonia from chest X-rays, which helps me understand what AI teams need from data.</p></div>
+<ol class="tl rv"><li><b>B.Tech, Artificial Intelligence</b><span>2021 to 2025. Built a CNN pneumonia detector in 2025</span></li>
+<li><b>Joined N.V. Data Systems</b><span>June 2024, Data Engineer</span></li>
+<li><b>Healthcare claims analytics</b><span>Metadata-driven ADF, Databricks, Databricks SQL</span></li>
+<li><b>Logistics revenue analysis</b><span>Microsoft Fabric, OneLake, Power BI</span></li>
+<li><b>Today</b><span>Building AI-ready data pipelines on Azure, Fabric and GCP</span></li></ol></div></section>
+
+<section id="skills"><div class="w"><h2 class="rv">Skills</h2><div class="sk">
+<div class="card rv"><h3>Azure data services</h3><p>Data Factory, Databricks, ADLS Gen2, Azure SQL, Key Vault, Azure Monitor</p></div>
+<div class="card rv"><h3>Data engineering</h3><p>ETL/ELT, metadata-driven pipelines, Medallion architecture, incremental loads, watermarking, SCD 1 and 2</p></div>
+<div class="card rv"><h3>Languages</h3><p>SQL, Python, PySpark, Apache Spark, Spark SQL</p></div>
+<div class="card rv"><h3>Lakehouse, GCP and BI</h3><p>Delta Lake, Unity Catalog, Microsoft Fabric, OneLake, Snowflake, Power BI, Google Cloud (Cloud Storage, BigQuery, Dataproc)</p></div>
+<div class="card rv"><h3>Orchestration and DevOps</h3><p>Lookup, ForEach and Copy activities, Linked Services, Integration Runtime, GitHub, CI/CD basics</p></div>
+<div class="card rv"><h3>Security and AI</h3><p>Managed Identity, Key Vault secrets, Logic Apps alerts, Azure OpenAI, Azure AI Search, NLP, TensorFlow/Keras, CNN, Deep Learning</p></div></div></div></section>
+
+<section id="experience"><div class="w"><h2 class="rv">Experience</h2>
+<div class="card job rv"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px"><h3>Data Engineer, N.V. Data Systems</h3><span class="meta">June 2024 to present</span></div>
+<ul class="pt"><li>Built and maintained ETL/ELT pipelines with SQL, PySpark and cloud technologies.</li>
+<li>Transformed data across Bronze, Silver and Gold layers in Databricks, Fabric Notebooks and Snowflake.</li>
+<li>Optimized SQL queries and ran validation to keep reporting data trustworthy.</li>
+<li>Ran daily batch and incremental loads through Azure Data Factory and Fabric Data Pipelines.</li>
+<li>Implemented SCD Type 1 and Type 2 logic to keep history and current data in warehouse tables.</li>
+<li>Worked with cross-functional teams to fix production issues and improve pipeline performance.</li></ul></div></div></section>
+
+<section id="projects"><div class="w"><h2 class="rv">Projects</h2>
+<div class="card pj rv"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px"><h3>Healthcare Patient Monitoring and Claims Analytics</h3><span class="meta">Healthcare</span></div>
+<div class="arch" data-a="hc"></div>
+<ul class="pt"><li>Metadata-driven ADF pipelines ingest data from Azure SQL Database and insurance provider REST APIs.</li>
+<li>Config files and metadata tables decide which tables get processed, so one pipeline serves many sources.</li>
+<li>Watermark-based incremental loads process only new and changed records.</li>
+<li>PySpark and SQL in Databricks handle cleansing, validation, deduplication and integration.</li>
+<li>Gold fact and dimension tables are served through Databricks SQL to Power BI reports on patients, billing and claims.</li></ul>
+<ul class="tags"><li>ADF</li><li>Databricks</li><li>ADLS Gen2</li><li>Delta Lake</li><li>Databricks SQL</li><li>PySpark</li><li>SQL</li></ul></div>
+<div class="card pj rv"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px"><h3>Logistics Revenue Analysis</h3><span class="meta">Logistics</span></div>
+<div class="arch" data-a="lg"></div>
+<ul class="pt"><li>End-to-end ETL/ELT with Fabric Data Factory Pipelines and Notebooks.</li>
+<li>Data from SFPT and other systems lands centrally in OneLake using the Medallion architecture.</li>
+<li>PySpark and SQL handle cleansing, joins and aggregations; incremental loads and quality checks keep data reliable.</li>
+<li>Root-cause analysis of production failures with development, DBA and business teams.</li>
+<li>Analytics-ready datasets power Power BI dashboards.</li></ul>
+<ul class="tags"><li>Microsoft Fabric</li><li>OneLake</li><li>Fabric Notebooks</li><li>PySpark</li><li>Python</li><li>SQL</li></ul></div>
+<div class="card pj rv"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px"><h3>Pneumonia Detection using a CNN</h3><span class="meta">AI project · Jan to May 2025</span></div>
+<div class="arch" data-a="ai"></div>
+<ul class="pt"><li>Built a deep learning system that detects pneumonia from chest X-ray images using a Convolutional Neural Network.</li>
+<li>Preprocessed images with resizing, normalization and data augmentation to improve accuracy.</li>
+<li>Trained the CNN to classify X-rays as Pneumonia or Normal, and evaluated it on accuracy, loss and validation metrics.</li>
+<li>Wrapped the model in a simple upload-and-predict web app using Python, Pillow and Gunicorn.</li>
+<li>Gained hands-on exposure to CNN architecture, feature extraction and model optimization.</li></ul>
+<ul class="tags"><li>Python</li><li>TensorFlow/Keras</li><li>CNN</li><li>Deep Learning</li><li>Image Processing</li><li>Pillow</li><li>Gunicorn</li></ul></div>
+<div class="card pj rv"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px"><h3>E-commerce Sales Analytics on Google Cloud</h3><span class="meta">Personal project · GCP</span></div>
+<div class="arch" data-a="gcp"></div>
+<ul class="pt"><li>Personal project built to practice data engineering on Google Cloud with an e-commerce dataset.</li>
+<li>Raw CSV and JSON files land in Cloud Storage, then PySpark on Dataproc cleans, validates and deduplicates them.</li>
+<li>Data is organized in Bronze, Silver and Gold layers, with Silver and Gold tables stored in BigQuery.</li>
+<li>Gold fact and dimension tables power sales, revenue and order dashboards in Looker Studio.</li></ul>
+<ul class="tags"><li>Cloud Storage</li><li>Dataproc</li><li>BigQuery</li><li>PySpark</li><li>SQL</li><li>Looker Studio</li></ul></div></div></section>
+<section id="certs"><div class="w"><h2 class="rv">Certifications</h2><div class="cert">
+<div class="card rv"><h3>SQL Certification of Accomplishment</h3><span class="meta">HackerRank · Jan 2026</span><p>Covers SELECT, JOIN, GROUP BY and subqueries.</p><p class="meta" style="font-size:13px">Credential ID: 9572593cb710</p><p style="margin-top:14px"><a href="https://www.hackerrank.com/certificates/9572593cb710" target="_blank" rel="noopener" style="color:var(--a1)">View certificate</a></p></div>
+<div class="card rv"><h3>Power Programmer Virtual Experience Program</h3><span class="meta">Infosys · Apr 2023</span><p>Skills: Python, SQL and more.</p><p style="margin-top:14px"><a href="https://drive.google.com/file/d/1uVjirwprCvoukcwTrqFGw-8mDKDbOU9Y/view?usp=drive_link" target="_blank" rel="noopener" style="color:var(--a1)">View certificate</a></p></div></div></div></section>
+
+<section id="resume"><div class="w"><div class="card rs rv"><div><h2>Resume</h2>
+<p>Everything on this page in one PDF: experience, projects, skills and education.</p>
+<div class="btns"><a class="btn p" href="Aryan_Bhagat_Resume.pdf" download="Aryan_Bhagat_Resume.pdf">Download PDF</a><a class="btn" href="https://drive.google.com/file/d/1IpEeNigIis1H4Q9M-zZSXzj19S9211pF/view?usp=sharing" target="_blank" rel="noopener">View online</a></div></div>
+<ul class="ct" style="margin:0"><li>Role: Azure Data Engineer</li><li>Experience: 2.5+ years</li><li>Location: Pune, Maharashtra</li><li>Degree: B.Tech in AI, 2025</li><li>Cloud: Azure, Fabric, GCP</li></ul></div></div></section>
+
+<section id="contact"><div class="w"><h2 class="rv">Let’s talk</h2>
+<p class="rv" style="max-width:54ch;margin:0 0 22px">I’m open to data engineering roles and interesting pipeline problems. Email is the fastest way to reach me.</p>
+<ul class="ct rv"><li><span>Email</span><a href="mailto:aryanab2412@gmail.com">aryanab2412@gmail.com</a></li><li><span>Phone</span><a href="tel:+917058247634">+91 70582 47634</a></li><li><span>LinkedIn</span><a href="https://www.linkedin.com/in/aryanbhagat02" target="_blank" rel="noopener">linkedin.com/in/aryanbhagat02</a></li><li><span>GitHub</span><a href="https://github.com/aryanbhagat2412" target="_blank" rel="noopener">github.com/aryanbhagat2412</a></li></ul>
+<a class="btn p" href="mailto:aryanab2412@gmail.com">Send an email</a></div></section>
+</main>
+<footer><div class="w">© 2026 Aryan Bhagat</div></footer>
+
+<script>
+const $$=s=>[...document.querySelectorAll(s)];
+const A={hc:{t:"Healthcare source systems",s:["Patient / EHR data","Doctor / hospital data","Appointments","Lab reports / medical records","Billing / insurance claims"],c:"Source paths, table names, watermarks and load type drive the ingestion.",g:[["Azure Data Factory","Data ingestion"],["ADLS Gen2 Bronze","Raw data","br"],["Azure Databricks","PySpark notebooks"],["Silver","Validation, deduplication, standardization","sv"],["Business transformation","Joins, aggregations, SCD Type 1 and 2"],["Gold","Curated fact and dimension tables","gd"],["Databricks SQL","Serving layer"],["Power BI","Dashboards"]],mt:"Monitoring and governance",m:"Azure Monitor, Key Vault, RBAC, audit logs",o:"1, 3 and 6"},
+lg:{t:"Source systems",s:["Orders","Customers","Products","Shipments","Sales CSV / JSON"],c:"Source paths, table names, load type and watermarks drive the ingestion.",g:[["Fabric Data Pipeline","Data ingestion"],["OneLake Bronze","Raw data","br"],["Fabric Notebooks","PySpark, validation, deduplication"],["OneLake Silver","Cleaned and standardized data","sv"],["Business transformations","Joins, aggregations, SCD Type 1 and 2"],["OneLake Gold","Fact and dimension tables","gd"],["Power BI semantic model","Reporting layer"],["Business dashboards","Sales, revenue, orders, delivery performance"]],mt:"Monitoring and logging",m:"Pipeline status, error handling, data quality checks",o:"1 and 3"},
+gcp:{t:"Source files (CSV / JSON)",s:["Orders","Customers","Products","Payments"],g:[["Cloud Storage Bronze","Raw files","br"],["Dataproc PySpark","Cleaning, validation, deduplication"],["BigQuery Silver","Standardized tables","sv"],["BigQuery transformations","Joins and aggregations"],["BigQuery Gold","Fact and dimension tables","gd"],["Looker Studio","Sales, revenue and order dashboards"]]},
+ai:{g:[["Chest X-ray upload","Image submitted in the web app"],["Preprocessing","Resize, normalize, augment"],["CNN model","TensorFlow/Keras classifier"],["Prediction","Pneumonia or Normal"]]}};
+$$(".arch").forEach(e=>{const a=A[e.dataset.a];e.innerHTML=(a.t?`<div class="top"${a.c?"":' style="grid-template-columns:1fr"'}><div class="pn"><h4>${a.t}</h4><div class="cs">${a.s.map(x=>`<span>${x}</span>`).join("")}</div></div>${a.c?`<div class="pn"><h4>Configuration files</h4><p>${a.c}</p></div>`:""}</div>`:"")+`<div class="stg">${a.g.map((x,i)=>`<div class="sg ${x[2]||""}"><i>${i+1}</i><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}</div>`+(a.m?`<div class="mn"><b>${a.mt}</b>: ${a.m}. Watches stages ${a.o}.</div>`:"")});
+</script>
+</body>
+</html>
